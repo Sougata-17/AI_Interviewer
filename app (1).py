@@ -1,7 +1,7 @@
 import streamlit as st
 from graph.interview_graph import graph
-from modules.evaluate_answer import evaluate_answer
-from modules.final_report import generate_final_report
+from module.evaluate_answer import evaluate_answer
+from module.final_report import generate_final_report
 
 # ─────────────────────────────────────────────────────────────
 # 1. PAGE CONFIG
