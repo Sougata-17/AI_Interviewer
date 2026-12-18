@@ -2,11 +2,11 @@ from langgraph.graph import StateGraph,START,END
 from graph.graph_state import state
 from graph.next_question_decide_node import next_question
 from graph.current_question_node import interview_node
-from modules.evaluate_answer import evaluate_answer
-from modules.final_report import generate_final_report
-from modules.pdf_loader import extract_text_from_pdf
-from modules.question_generator import generate_question_from_skill
-from modules.skill_extractor import extract_skill_from_resume
+from module.evaluate_answer import evaluate_answer
+from module.final_report import generate_final_report
+from module.pdf_loader import extract_text_from_pdf
+from module.question_generator import generate_question_from_skill
+from module.skill_extractor import extract_skill_from_resume
 
 
 graph_builder = StateGraph(state)
