@@ -1,9 +1,10 @@
+import re
 from langchain_groq import ChatGroq
 from langchain_core.prompts import PromptTemplate
 from dotenv import load_dotenv
 load_dotenv()
 
-llm = ChatGroq(model="openai/gpt-oss-120b")
+llm = ChatGroq(model='openai/gpt-oss-120b')
 
 def generate_final_report(state):
     prompt = PromptTemplate.from_template(
@@ -29,4 +30,7 @@ def generate_final_report(state):
         'answer' : state['answers'],
         'scores' : state["scores"]
     })
-    return {'report' : result.content}
+    
+    # Clean extra blank lines
+    report = re.sub(r'\n{3,}', '\n\n', result.content.strip())
+    return {'report' : report}
