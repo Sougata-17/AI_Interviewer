@@ -422,7 +422,8 @@ def page_report():
     # ── AI written feedback ───────────────────────────────────
     st.markdown('<div class="sec-title">🤖 AI Feedback</div>', unsafe_allow_html=True)
     if state.get("report"):
-        st.markdown(f'<div class="feedback">{state["report"]}</div>', unsafe_allow_html=True)
+        with st.container(border=True):
+            st.markdown(state["report"])
 
     # ── Start over button ─────────────────────────────────────
     st.markdown('<hr class="divider">', unsafe_allow_html=True)
