@@ -138,7 +138,7 @@ html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
 .sec-title    { font-family:'Sora',sans-serif; font-size:1.1rem; font-weight:600; color:var(--ink); margin:1.5rem 0 .85rem; }
 
 /* ── Report feedback card ── */
-.feedback     { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:1.4rem 1.5rem; line-height:1.9; color:var(--ink); white-space:pre-line; box-shadow:var(--shadow); font-size:.95rem; }
+.feedback     { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:1.4rem 1.5rem; line-height:1.9; color:var(--ink); box-shadow:var(--shadow); font-size:.95rem; }
 
 /* ── Buttons ── */
 .stButton > button {
